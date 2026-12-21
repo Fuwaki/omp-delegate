@@ -71,3 +71,7 @@ python3 "$J" wait --job Config --stream
 ```sh
 python3 -B -m unittest discover -s tests -v
 ```
+
+## 许可证
+
+[MIT License](LICENSE) © 2026 Fuwaki
